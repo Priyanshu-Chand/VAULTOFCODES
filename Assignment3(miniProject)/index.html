@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EditKaro.in Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>EditKaro.in Portfolio</h1>
+      <p>Professional Social Media Marketing & Video Editing Agency</p>
+    </header>
+
+    <section class="controls">
+      <input type="text" id="searchBar" placeholder="Search videos..." />
+      <div class="filter-buttons">
+        <button data-category="all" class="active">All</button>
+        <button data-category="short">Short Form</button>
+        <button data-category="long">Long Form</button>
+        <button data-category="gaming">Gaming</button>
+        <button data-category="football">Football</button>
+        <button data-category="ecom">E-Commerce Ads</button>
+        <button data-category="documentary">Documentary</button>
+        <button data-category="color">Color Grading</button>
+        <button data-category="anime">Anime</button>
+        <button data-category="ads">Ads</button>
+      </div>
+    </section>
+
+    <div class="video-grid" id="videoGrid">
+      <div class="video-card" data-category="short">
+        <img src="https://picsum.photos/400/250?random=1" alt="Short Video" />
+        <h3>Short Edit Sample</h3>
+      </div>
+
+      <div class="video-card" data-category="long">
+        <img src="https://picsum.photos/400/250?random=2" alt="Long Video" />
+        <h3>Long Video Edit</h3>
+      </div>
+
+      <div class="video-card" data-category="gaming">
+        <img
+          src="https://picsum.photos/400/250?random=3"
+          alt="Gaming Montage"
+        />
+        <h3>Gaming Montage</h3>
+      </div>
+
+      <div class="video-card" data-category="football">
+        <img
+          src="https://picsum.photos/400/250?random=4"
+          alt="Football Highlight"
+        />
+        <h3>Football Highlight</h3>
+      </div>
+
+      <div class="video-card" data-category="ecom">
+        <img src="https://picsum.photos/400/250?random=5" alt="E-commerce Ad" />
+        <h3>E-commerce Ad</h3>
+      </div>
+
+      <div class="video-card" data-category="documentary">
+        <img src="https://picsum.photos/400/250?random=6" alt="Documentary" />
+        <h3>Documentary Style</h3>
+      </div>
+
+      <div class="video-card" data-category="color">
+        <img
+          src="https://picsum.photos/400/250?random=7"
+          alt="Color Grading Reel"
+        />
+        <h3>Color Grading Reel</h3>
+      </div>
+
+      <div class="video-card" data-category="anime">
+        <img src="https://picsum.photos/400/250?random=8" alt="Anime Edit" />
+        <h3>Anime Edit</h3>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox hidden">
+      <div class="lightbox-content">
+        <span id="closeLightbox" class="close-btn">&times;</span>
+        <iframe
+          id="lightboxVideo"
+          src=""
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+        <p id="lightboxTitle"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
